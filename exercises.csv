@@ -1,0 +1,60 @@
+target_muscle,equipment,exercise_name
+Chest,Barbell,Flat Barbell Bench Press
+Chest,Barbell,Incline Barbell Bench Press
+Chest,Dumbbell,Flat Dumbbell Press
+Chest,Dumbbell,Incline Dumbbell Press
+Chest,Dumbbell,Dumbbell Flyes
+Chest,Cable,Standing Cable Crossover
+Chest,Cable,Low-to-High Cable Fly
+Chest,Machine,Pec Deck Machine Fly
+Chest,Machine,Seated Chest Press Machine
+Chest,Bodyweight,Push-Ups
+Chest,Bodyweight,Weighted Dips (Chest Focus)
+Back,Barbell,Conventional Deadlift
+Back,Barbell,Bent-Over Barbell Row
+Back,Dumbbell,Single-Arm Dumbbell Row
+Back,Dumbbell,Dumbbell Pullover
+Back,Cable,Wide-Grip Lat Pulldown
+Back,Cable,Seated Cable Row
+Back,Cable,Straight-Arm Cable Pulldown
+Back,Machine,T-Bar Row Machine
+Back,Machine,Assisted Pull-Up Machine
+Back,Bodyweight,Pull-Ups
+Shoulders,Barbell,Overhead Barbell Press (OHP)
+Shoulders,Dumbbell,Seated Dumbbell Shoulder Press
+Shoulders,Dumbbell,Dumbbell Lateral Raises
+Shoulders,Dumbbell,Dumbbell Rear Delt Fly
+Shoulders,Cable,Cable Lateral Raises
+Shoulders,Cable,Cable Face Pulls
+Shoulders,Machine,Shoulder Press Machine
+Shoulders,Machine,Reverse Pec Deck (Rear Delt)
+Biceps,Barbell,Barbell Bicep Curl
+Biceps,Barbell,EZ-Bar Preacher Curl
+Biceps,Dumbbell,Alternating Dumbbell Curl
+Biceps,Dumbbell,Incline Dumbbell Curl
+Biceps,Dumbbell,Hammer Curl
+Biceps,Cable,Cable Rope Hammer Curl
+Biceps,Cable,Straight-Bar Cable Curl
+Biceps,Machine,Machine Bicep Curl
+Triceps,Barbell,Close-Grip Bench Press
+Triceps,Barbell,EZ-Bar Skullcrushers
+Triceps,Dumbbell,Overhead Dumbbell Tricep Extension
+Triceps,Dumbbell,Dumbbell Tricep Kickback
+Triceps,Cable,Cable Rope Tricep Pushdown
+Triceps,Cable,Overhead Cable Tricep Extension
+Triceps,Machine,Tricep Dip Machine
+Triceps,Bodyweight,Bench Dips
+Legs,Barbell,Barbell Back Squat
+Legs,Barbell,Romanian Deadlift (RDL)
+Legs,Dumbbell,Dumbbell Goblet Squat
+Legs,Dumbbell,Dumbbell Walking Lunges
+Legs,Machine,Leg Press Machine
+Legs,Machine,Seated Leg Extension
+Legs,Machine,Lying Hamstring Curl
+Legs,Machine,Standing Calf Raise Machine
+Legs,Smith Machine,Smith Machine Squat
+Core,Bodyweight,Hanging Leg Raises
+Core,Bodyweight,Plank (Seconds as Reps)
+Core,Cable,Cable Woodchoppers
+Core,Cable,Kneeling Cable Crunch
+Core,Machine,Ab Crunch Machine
